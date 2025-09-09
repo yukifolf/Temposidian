@@ -1,8 +1,13 @@
 /*
-
 This CSS file will be included with your plugin, and
 available in the app when your plugin is enabled.
-
-If your plugin does not need CSS, delete this file.
-
 */
+
+/* Tempo calendar styles */
+.tempo-calendar { border-collapse: collapse; margin-top: 8px; }
+.tempo-calendar th, .tempo-calendar td { border: 1px solid var(--background-modifier-border); padding: 4px; text-align: center; }
+.tempo-calendar td.empty { background: var(--background-secondary); }
+.tempo-calendar button { width: 100%; padding: 4px 0; background: transparent; border: none; cursor: pointer; }
+.tempo-calendar button.today { outline: 2px solid var(--interactive-accent); border-radius: 4px; }
+.tempo-calendar-nav { display: flex; gap: 8px; align-items: center; margin-top: 8px; }
+.tempo-calendar-nav button { padding: 2px 6px; }
